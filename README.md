@@ -1,4 +1,4 @@
-# 1: Idea Of Project
+# 1: Idea Of The Project
 
 This project builds a discrete-event simulation of a campus coffee shop using Python and SimPy.
 Every customer goes through three stages: Cashier (order and pay) → Barista (drink preparation) → Pickup.
@@ -19,8 +19,8 @@ less than 5 minutes and only about 2% leave.
 **Note:** Wages, staffing levels, breaks and failure rates are assumptions, so the costs depend on them.
 
 #########################################
-# 2: Team Members and what each person worked 
-@@@#######################################
+# 2: Team Members and their work  
+#########################################
 
 Saba (Stage 01): Data Preprocessing
 
@@ -50,7 +50,7 @@ Compared simulated arrivals, customer mix, balking and reneging with the observe
 Justified a terminating study and used 226 replications to reach ±5% precision.
 Applied common random numbers (48% variance reduction) and antithetic variates (6%).
 
-Shahd (Stage 05): Experiments and Optimisation
+Shahed (Stage 05): Experiments and Optimisation
 
 Ran a 2³ factorial experiment on cashiers, baristas and the express lane, with main and interaction effects.
 Searched for the cheapest hourly plan meeting the 80% target: 59 JOD per day, compared with 64 today.
